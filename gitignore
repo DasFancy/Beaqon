@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Logs and results — never commit raw experiment data
+logs/
+results/
+*.log
+*.oml
+*.csv
+
+# Environment — NEVER commit secrets
+.env
+.env.*
+*.env
+
+# IDQ QRNG URL — keep out of version control
+# Set via: export QRNG_URL="https://your-url.ngrok-free.app"
+
+# FiT-IoT credentials
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# NIST STS build artifacts
+NIST-Statistical-Test-Suite-master/sts/obj/
+NIST-Statistical-Test-Suite-master/sts/assess
+NIST-Statistical-Test-Suite-master/sts/experiments/
+
+# Temporary
+*.tmp
+*.bak

@@ -245,7 +245,7 @@ If you use Beaqon in your research, please cite:
 ```bibtex
 @inproceedings{beaqon2026,
   title     = {Beaqon: Verifiable Randomness Beacon with Hardware Quantum Entropy on Constrained IoT Nodes},
-  author    = {Siddhart Das},
+  author    = {Siddharth Das},
   booktitle = {Proceedings of IEEE Global Communications Conference (GLOBECOM)},
   year      = {2026},
   note      = {Communication and Information System Security Symposium}
